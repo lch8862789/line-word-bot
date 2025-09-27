@@ -1,0 +1,79 @@
+{
+  "password": {
+    "synonyms": [
+      "word",
+      "parole",
+      "watchword",
+      "countersign"
+    ]
+  },
+  "receipt": {
+    "synonyms": [
+      "acknowledge",
+      "reception",
+      "receiving"
+    ]
+  },
+  "refund": {
+    "synonyms": [
+      "return",
+      "repayment",
+      "repay",
+      "give back"
+    ]
+  },
+  "wallet": {
+    "synonyms": [
+      "billfold",
+      "notecase"
+    ]
+  },
+  "appointment": {
+    "synonyms": [
+      "engagement",
+      "designation",
+      "date",
+      "assignment",
+      "appointee",
+      "naming"
+    ]
+  },
+  "currency": {
+    "synonyms": [
+      "vogue",
+      "currentness",
+      "up-to-dateness"
+    ]
+  },
+  "accommodation": {
+    "synonyms": [
+      "adjustment",
+      "fitting"
+    ]
+  },
+  "itinerary": {
+    "synonyms": [
+      "travel guidebook",
+      "travel plan"
+    ]
+  },
+  "reservation": {
+    "synonyms": [
+      "qualification",
+      "mental reservation",
+      "booking",
+      "arriere pensee",
+      "reserve"
+    ]
+  },
+  "transfer": {
+    "synonyms": [
+      "shift",
+      "channel",
+      "change",
+      "transmit",
+      "conveyance",
+      "transpose"
+    ]
+  }
+}

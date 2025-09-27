@@ -1,0 +1,7 @@
+Flask==3.1.2
+line-bot-sdk==3.19.1
+python-dotenv==1.0.1
+gunicorn==22.0.0
+# 若要用每日 9 點排程，再加：
+APScheduler==3.10.4
+tzlocal>=5.2
